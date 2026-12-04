@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e295-complete-version-space-2026-11-25",
+  "seal": "OMEGA-000000256",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T16:31:55Z",
+  "sealed_merkle_root": "74dcecc65471db00f40ec2c61902c2c6de4d9b0b6d70ae946854dd5a8babb5b2",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]
