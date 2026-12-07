@@ -1,0 +1,33 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 0,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 1,
+  "verifiers_run_ok": 0,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "e295-complete-version-space-2026-11-25",
+   "seal": "OMEGA-000000256",
+   "listing": "MANIFEST.json",
+   "files_verified": 6,
+   "verifier": "verify_e295_offline.py",
+   "tail": "{\"schema\": \"cain42.e295.verification.v1\", \"checks\": 13, \"passed\": 11, \"failed\": [{\"check\": \"hashes\", \"ok\": false, \"detail\": null}, {\"check\": \"merkle\", \"ok\": false, \"detail\": null}], \"verdict\": \"NOT_SUPPORTED\", \"h1\": false, \"h2\": true, \"kept\": 23, \"rejected_false\": 0}",
+   "verifier_state": "fail",
+   "state": "FAIL",
+   "reasons": [
+    "verifier_exit_1"
+   ],
+   "published_explanation": "study WITHDRAWN before publication (unsound candidate filter); kept as a record, not cited as evidence",
+   "seconds": 0.12
+  }
+ ]
+}
